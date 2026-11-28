@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#176b50" />
+  <meta name="description" content="Jelajah Ilmu — ruang belajar interaktif PAI kelas 5 semester ganjil." />
+  <title>Jelajah Ilmu — PAI Kelas 5</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="Jelajah Ilmu beranda"><span class="brand-mark">✦</span><span><b>Jelajah Ilmu</b><small>PAI • Kelas 5</small></span></a>
+      <div class="profile-mini"><div class="avatar" id="avatar">S</div><div><b id="sideName">Siswa</b><small>Penjelajah ilmu</small></div></div>
+      <nav class="nav-list" aria-label="Navigasi utama">
+        <button class="nav-item active" data-page="home"><span>⌂</span> Beranda</button>
+        <button class="nav-item" data-page="materi"><span>▤</span> Jelajah Materi</button>
+        <button class="nav-item" data-page="game"><span>✧</span> Arena Permainan</button>
+        <button class="nav-item" data-page="latihan"><span>☑</span> Latihan per Bab</button>
+        <button class="nav-item" data-page="simulasi"><span>◷</span> Simulasi UAS</button>
+        <button class="nav-item" data-page="leaderboard"><span>♛</span> Papan Juara</button>
+        <button class="nav-item" data-page="prestasi"><span>★</span> Pencapaian</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="mini-tip">🌱 <b>Langkah kecil setiap hari membawa ilmu lebih melekat.</b></div><small>Jelajah Ilmu v1.0</small></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="menuToggle" aria-label="Buka menu">☰</button><div class="crumb" id="crumb">Beranda <span>/</span> Semester Ganjil</div><div class="top-actions"><span class="xp-pill">✦ <b id="xpTop">0</b> XP</span><button class="name-button" id="changeName">Ubah nama</button></div></header>
+      <div class="content" id="app"></div>
+      <footer class="footer">Belajar dengan gembira • Berlatih dengan jujur • Bertumbuh setiap hari</footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <dialog id="nameDialog" class="modal"><form method="dialog" id="nameForm"><div class="modal-head"><div><small>IDENTITAS PENJELAJAH</small><h2>Siapa namamu?</h2></div><button class="icon-button" value="cancel" aria-label="Tutup">×</button></div><p>Gunakan nama panggilan jika tidak ingin menampilkan nama lengkap di papan juara.</p><label for="studentName">Nama tampilan</label><input id="studentName" maxlength="24" placeholder="Contoh: Aisyah" required /><button class="btn primary full" value="default">Mulai menjelajah</button></form></dialog>
+  <dialog id="resultDialog" class="modal"><div id="resultContent"></div></dialog>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
